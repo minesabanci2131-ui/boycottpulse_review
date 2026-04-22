@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Secrets
+*.session
+
+# Data (optional)
+output/
+# PyCharm
+.idea/
